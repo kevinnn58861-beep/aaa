@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galeri XII SMAN 1 KAPUAS BARAT</title>
+<style>
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background: #f4f4f4; }
+header { background: #2c3e50; color: white; text-align: center; padding: 2rem; }
+
+.class-section { padding: 50px 20px; text-align: center; min-height: 400px; border-bottom: 5px solid rgba(0,0,0,0.1); }
+h2 { font-size: 2.5rem; margin-bottom: 10px; }
+.school-name { font-weight: bold; display: block; margin-bottom: 20px; }
+
+/* Tema Tiap Kelas */
+.tema-dayak { background-color: #8B4513; color: #fdf5e6; } /* Coklat Etnik */
+.tema-laut { background-color: #0077be; color: white; } /* Biru Laut */
+.tema-langit { background-color: #87CEEB; color: #333; } /* Biru Muda */
+.tema-alam { background-color: #2e8b57; color: white; } /* Hijau Hutan */
+
+/* Tempat Foto (Grid) */
+.photo-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+gap: 20px;
+max-width: 1000px;
+margin: 0 auto;
+}
+
+.photo-placeholder {
+background: rgba(255, 255, 255, 0.2);
+border: 2px dashed #fff;
+height: 200px;
+display: flex;
+align-items: center;
+justify-content: center;
+border-radius: 10px;
+}
+
+img { width: 100%; height: 100%; object-fit: cover; border-radius: 10px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Memori Kelas XII</h1>
+<p>SMAN 1 KAPUAS BARAT</p>
+</header>
+
+<section class="class-section tema-dayak">
+<span class="school-name">SMAN 1 KAPUAS BARAT</span>
+<h2>XII-A: Budaya Dayak</h2>
+<div class="photo-container">
+<div class="photo-placeholder"><img src="xii_a_1.jpg" alt="Foto XII-A"></div>
+<div class="photo-placeholder"><img src="xii_a_2.jpg" alt="Foto XII-A"></div>
+<div class="photo-placeholder">Tempat Foto XII-A</div>
+</div>
+</section>
+
+<section class="class-section tema-laut">
+<span class="school-name">SMAN 1 KAPUAS BARAT</span>
+<h2>XII-B: Kedalaman Laut</h2>
+<div class="photo-container">
+<div class="photo-placeholder">Tempat Foto XII-B</div>
+<div class="photo-placeholder">Tempat Foto XII-B</div>
+<div class="photo-placeholder">Tempat Foto XII-B</div>
+</div>
+</section>
+
+<section class="class-section tema-langit">
+<span class="school-name">SMAN 1 KAPUAS BARAT</span>
+<h2>XII-C: Cakrawala Langit</h2>
+<div class="photo-container">
+<div class="photo-placeholder">Tempat Foto XII-C</div>
+<div class="photo-placeholder">Tempat Foto XII-C</div>
+<div class="photo-placeholder">Tempat Foto XII-C</div>
+</div>
+</section>
+
+<section class="class-section tema-alam">
+<span class="school-name">SMAN 1 KAPUAS BARAT</span>
+<h2>XII-D: Pesona Alam</h2>
+<div class="photo-container">
+<div class="photo-placeholder">Tempat Foto XII-D</div>
+<div class="photo-placeholder">Tempat Foto XII-D</div>
+<div class="photo-placeholder">Tempat Foto XII-D</div>
+</div>
+</section>
+
+<footer>
+<p style="text-align: center; padding: 20px;">&copy; 2024 SMAN 1 KAPUAS BARAT</p>
+</footer>
+
+</body>
+</html>
+
